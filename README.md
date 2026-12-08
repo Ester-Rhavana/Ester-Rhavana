@@ -8,10 +8,10 @@ Atualmente, estou construindo minha trajetória na área de desenvolvimento de s
 Tenho focado muito em estudar principalmente Java, Spring Boot e MySQL. 
 Por aqui você encontrará projetos de:
 
-- ✿ **Back-end**
-- ✿ **Front-end**
-- ✿ **Full-stack**
-- ✿ **Projetos independentes de outras áreas**
+- ⚙️ **Back-end**
+- 🖥️ **Front-end**
+- 🔧 **Full-stack**
+- 🧩 **Projetos independentes de outras áreas**
 
 <br/>
 
