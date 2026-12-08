@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Ester Rhavana
 
-**Desenvolvedora FullStack em Formação**
+**`Desenvolvedora FullStack em Formação`**
 
 Oie!:)
 Me chamo Ester, tenho 21 anos e sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER.
@@ -13,6 +13,6 @@ Por aqui você encontrará projetos de:
 - ✿ **Full-stack**
 - ✿ **Projetos independentes de outras áreas**
 
-**Estou em busca da minha primeira oportunidade de estágio na área de tecnologia, onde realmente possa aplicar tudo que já aprendi e iniciar minha carreira!**
+
 
 
