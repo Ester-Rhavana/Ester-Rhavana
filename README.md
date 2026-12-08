@@ -16,11 +16,8 @@ Por aqui você encontrará projetos de:
 <br/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU_USUARIO/" target="_blank">
-    <img 
-      src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" 
-      alt="LinkedIn"
-    />
+  <a href="https://www.linkedin.com/in/ester-reges-silveira-656470392/" target="_blank">
+    <img src="https://img.shields.io/badge/MEU_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="Meu LinkedIn"/>
   </a>
 </p>
 
